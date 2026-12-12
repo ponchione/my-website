@@ -6,3 +6,19 @@ updates:
     directory: /
     schedule:
       interval: weekly
+
+  # One pull request a month with every npm update in it.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      npm:
+        patterns: ['*']
+    ignore:
+      # typescript-eslint doesn't support 6.1 or later yet. Remove this once it does.
+      - dependency-name: typescript
+        versions: ['>=6.1.0']
+      # Follows the Node version in .nvmrc.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
