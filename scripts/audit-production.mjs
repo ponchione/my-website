@@ -1,13 +1,13 @@
 import { spawnSync } from 'node:child_process'
 
 // `npm audit` over everything except dev dependencies, failing on any advisory except the
-// ones listed here. An advisory belongs here only when no patched release exists and it
+// ones listed here. An advisory belongs here only when no release that fixes it can be
+// installed (none exists, or the package that needs it doesn't accept it yet) and it
 // can't reach visitors: the site ships as static files and worker.ts, which imports
 // nothing. A listed advisory that stops showing up also fails the check, so its entry
 // comes out once a fix lands.
 const ACCEPTED = {
-  'GHSA-86w9-cpqp-85rv': 'node-forge (every release through 1.4.0, the latest), via nuxt → nitropack → listhen. It only makes the local dev server\'s HTTPS certificate. Upstream: https://github.com/digitalbazaar/forge/issues/1149',
-  'GHSA-vfj7-8cjw-p6xm': 'braces (every release through 3.0.3, the latest), via @nuxt/content → micromatch. It only matches this repository\'s own file patterns during the build. Upstream: https://github.com/micromatch/braces/issues/70',
+  'GHSA-mrhx-c7xc-m3w5': 'zod 3 (fixed only in 4.6.6; every 3.x release is affected), via @nuxt/content, whose latest release needs ^3.25.76. It only checks this repository\'s own collection schema during the build, and no zod code is in the generated site. Upstream: https://github.com/nuxt/content/issues/3825',
 }
 
 const audit = spawnSync('npm', ['audit', '--omit=dev', '--json'], { encoding: 'utf8' })

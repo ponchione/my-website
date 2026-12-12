@@ -197,8 +197,6 @@ drop off the map.
   character sheet isn't modal and doesn't.
 - Headless SwiftShader also slows the browser's smooth scrolling: a second key press
   inside a letter can look ignored for seconds. It isn't; wait longer.
-- `scripts/verify-preview.mjs` still checks the pre-map site (the side nav on `/`, the
-  old blog pages), so it fails against the current site until it's rewritten.
 
 ## Verifying visually
 
@@ -209,7 +207,6 @@ needs SwiftShader in headless Chromium, which is slow, so use long timeouts and
 
 ```js
 chromium.launch({
-  executablePath: '~/.cache/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell',
   args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
 })
 // wait until `.realm-veil` is gone before shooting

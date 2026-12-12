@@ -297,7 +297,7 @@ step(state: GameState): GameState // one month: computer houses, movement, battl
   Anything like `log`, such as the development scale, is precomputed by the map build.
   The RNG is mulberry32, on 32-bit integer operations.
 - Houses and counties are processed in id order.
-- Only relative imports and erasable TypeScript (no enums), so Node 24 runs it directly
+- Only relative imports and erasable TypeScript (no enums), so Node runs it directly
   for the harness.
 - As a rough guard, if the engine grows past ~1,000 lines, something out of scope has
   crept in. After phase 4 it is about 1,080, of which `events.ts` is mostly the events'
