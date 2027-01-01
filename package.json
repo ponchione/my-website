@@ -23,25 +23,25 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@lucide/vue": "^1.91.0",
-    "@nuxt/content": "^3.17.0",
+    "@lucide/vue": "^1.96.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxtjs/color-mode": "^4.2.0",
     "@tailwindcss/vite": "^4.3.5",
     "better-sqlite3": "^13.2.0",
     "nuxt": "^4.7.1",
-    "reka-ui": "^2.12.0",
+    "reka-ui": "^2.13.1",
     "tailwindcss": "^4.3.5",
-    "three": "^0.187.0",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.1"
+    "three": "^0.188.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/test-utils": "^4.5.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@vue/test-utils": "^2.6.0",
     "eslint": "^10.17.0",
     "fflate": "^0.8.4",
@@ -52,8 +52,8 @@
     "sharp": "^0.35.6",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1",
-    "wrangler": "^4.173.1"
+    "vue-tsc": "^3.4.5",
+    "wrangler": "^4.177.0"
   },
   "overrides": {
     "minimatch": "^11.0.12",
